@@ -1,0 +1,6 @@
+{
+  "name": "N3XD PC Setup",
+  "description": "PC optimization, cleaning, and essential gaming software setup tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
